@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-neutral-50 text-neutral-900 antialiased dark:bg-neutral-950 dark:text-neutral-100;
+}
+
+.fade-in {
+  animation: fadeIn 700ms ease-out both;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fade-in {
+    animation: none;
+  }
+}
+
+.surface {
+  @apply border border-neutral-200/70 bg-white/70 text-neutral-900 backdrop-blur dark:border-neutral-800/80 dark:bg-neutral-900/60 dark:text-neutral-100;
+}
+
+.glow {
+  background: radial-gradient(800px 400px at 10% 20%, rgba(99, 102, 241, 0.12), transparent),
+    radial-gradient(700px 380px at 90% 0%, rgba(16, 185, 129, 0.12), transparent);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
