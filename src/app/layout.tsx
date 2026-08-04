@@ -9,10 +9,10 @@ const inter = Inter({
 });
 
 const description =
-  "H INNOV LLC is a US-based holding company operating across industrial engineering, digital platforms, and autonomous intelligence systems.";
+  "H INNOV LLC researches IAG and industrializes deterministic certification for evidence-gated, reproducible judgments. Operator of Florn. Delaware deep tech.";
 
 export const metadata: Metadata = {
-  title: "H INNOV LLC",
+  title: "H INNOV LLC — Certification before autonomy",
   description,
   openGraph: {
     title: "H INNOV LLC",
@@ -20,7 +20,9 @@ export const metadata: Metadata = {
     type: "website",
     siteName: "H INNOV LLC"
   },
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://www.hinnov.com")
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_SITE_URL || "https://hinnovcompany.vercel.app"
+  )
 };
 
 export default function RootLayout({

@@ -2,9 +2,11 @@ import Link from "next/link";
 import ThemeToggle from "./ThemeToggle";
 
 const navItems = [
-  { label: "Vision", href: "#vision" },
-  { label: "Portfolio", href: "#portfolio" },
-  { label: "About", href: "#about" },
+  { label: "Problem", href: "#problem" },
+  { label: "Thesis", href: "#thesis" },
+  { label: "Research", href: "#research" },
+  { label: "Engine", href: "#engine" },
+  { label: "Product", href: "#product" },
   { label: "Contact", href: "#contact" }
 ];
 
@@ -17,7 +19,7 @@ export default function Navbar() {
       >
         H INNOV LLC
       </Link>
-      <nav className="hidden items-center gap-6 text-sm text-neutral-600 dark:text-neutral-400 md:flex">
+      <nav className="hidden items-center gap-5 text-sm text-neutral-600 dark:text-neutral-400 xl:flex">
         {navItems.map((item) => (
           <Link
             key={item.label}
@@ -31,10 +33,12 @@ export default function Navbar() {
       <div className="flex items-center gap-3">
         <ThemeToggle />
         <Link
-          href="#contact"
+          href={`mailto:hinnovllc@gmail.com?subject=${encodeURIComponent(
+            "H INNOV LLC — investor inquiry"
+          )}`}
           className="surface hidden rounded-full px-4 py-2 text-xs font-semibold text-neutral-900 transition hover:border-neutral-300 dark:text-neutral-100 dark:hover:border-neutral-600 sm:inline-flex"
         >
-          Contact
+          Investors
         </Link>
       </div>
     </header>

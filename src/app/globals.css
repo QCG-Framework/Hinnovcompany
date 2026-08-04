@@ -18,6 +18,11 @@ body {
   animation: fadeIn 700ms ease-out both;
 }
 
+.fade-in-late {
+  animation: fadeIn 900ms ease-out both;
+  animation-delay: 120ms;
+}
+
 @keyframes fadeIn {
   from {
     opacity: 0;
@@ -30,7 +35,8 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .fade-in {
+  .fade-in,
+  .fade-in-late {
     animation: none;
   }
 }
@@ -40,8 +46,8 @@ body {
 }
 
 .glow {
-  background: radial-gradient(800px 400px at 10% 20%, rgba(99, 102, 241, 0.12), transparent),
-    radial-gradient(700px 380px at 90% 0%, rgba(16, 185, 129, 0.12), transparent);
+  background: radial-gradient(800px 400px at 10% 20%, rgba(14, 165, 233, 0.1), transparent),
+    radial-gradient(700px 380px at 90% 0%, rgba(45, 212, 191, 0.08), transparent);
 }
 
 .text-balance {
