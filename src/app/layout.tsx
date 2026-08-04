@@ -16,6 +16,10 @@ const description =
 export const metadata: Metadata = {
   title: "H INNOV LLC — Certification before autonomy",
   description,
+  icons: {
+    icon: [{ url: "/favicon.svg", type: "image/svg+xml" }],
+    shortcut: ["/favicon.svg"]
+  },
   openGraph: {
     title: "H INNOV LLC",
     description,
