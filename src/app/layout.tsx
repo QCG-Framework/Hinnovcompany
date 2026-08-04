@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import I18nProvider from "@/components/I18nProvider";
+import CookieConsent from "@/components/CookieConsent";
 import "./globals.css";
 
 const inter = Inter({
@@ -64,7 +65,10 @@ export default function RootLayout({
         <script dangerouslySetInnerHTML={{ __html: langBootstrap }} />
       </head>
       <body className={`${inter.variable} font-sans`}>
-        <I18nProvider>{children}</I18nProvider>
+        <I18nProvider>
+          {children}
+          <CookieConsent />
+        </I18nProvider>
       </body>
     </html>
   );

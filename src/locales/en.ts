@@ -146,7 +146,29 @@ const en = {
   },
   footer: {
     privacy: "Privacy",
-    terms: "Terms"
+    terms: "Terms",
+    cookies: "Cookie settings"
+  },
+  cookie: {
+    titleEu: "Cookies & privacy (EU / UK / Switzerland)",
+    titleCa: "Cookies & California privacy choices",
+    bodyEu:
+      "We use strictly necessary cookies to run this site and remember essential preferences. Optional analytics cookies are used only with your consent.",
+    bodyCa:
+      "We use necessary cookies to operate this site. California residents can opt out of optional analytics / “sale” or “sharing” of personal information as defined by California law. We do not sell personal information for money.",
+    acceptAll: "Accept all",
+    rejectOptional: "Reject optional",
+    doNotSell: "Do not sell or share",
+    customize: "Customize",
+    hidePrefs: "Hide details",
+    save: "Save choices",
+    necessary: "Strictly necessary",
+    necessaryHelp: "Required for security, language/theme basics, and storing your consent choice.",
+    analytics: "Analytics / measurement",
+    analyticsHelp: "Helps us understand aggregate traffic. Disabled unless you allow it."
+  },
+  legal: {
+    backHome: "Back to home"
   }
 };
 

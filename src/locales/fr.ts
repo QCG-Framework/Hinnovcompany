@@ -148,7 +148,30 @@ const fr: Dictionary = {
   },
   footer: {
     privacy: "Confidentialité",
-    terms: "Conditions"
+    terms: "Conditions",
+    cookies: "Paramètres cookies"
+  },
+  cookie: {
+    titleEu: "Cookies et confidentialité (UE / Royaume-Uni / Suisse)",
+    titleCa: "Cookies et choix de confidentialité Californie",
+    bodyEu:
+      "Nous utilisons des cookies strictement nécessaires pour faire fonctionner ce site et mémoriser les préférences essentielles. Les cookies d’analytique optionnels ne sont utilisés qu’avec votre consentement.",
+    bodyCa:
+      "Nous utilisons des cookies nécessaires pour opérer ce site. Les résidents californiens peuvent s’opposer à l’analytique optionnelle / à la « vente » ou au « partage » d’informations personnelles au sens du droit californien. Nous ne vendons pas d’informations personnelles contre rémunération.",
+    acceptAll: "Tout accepter",
+    rejectOptional: "Refuser l’optionnel",
+    doNotSell: "Ne pas vendre ni partager",
+    customize: "Personnaliser",
+    hidePrefs: "Masquer le détail",
+    save: "Enregistrer les choix",
+    necessary: "Strictement nécessaires",
+    necessaryHelp:
+      "Requis pour la sécurité, les préférences de base (langue/thème) et l’enregistrement de votre consentement.",
+    analytics: "Analytique / mesure",
+    analyticsHelp: "Aide à comprendre le trafic agrégé. Désactivé sauf si vous l’autorisez."
+  },
+  legal: {
+    backHome: "Retour à l’accueil"
   }
 };
 
