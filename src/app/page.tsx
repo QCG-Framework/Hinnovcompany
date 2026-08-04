@@ -1,15 +1,20 @@
+"use client";
+
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Section from "@/components/Section";
 import Footer from "@/components/Footer";
 import CopyButton from "@/components/CopyButton";
+import { useI18n } from "@/components/I18nProvider";
 
 const CONTACT_EMAIL = "hinnovllc@gmail.com";
-const INVESTOR_MAIL = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
-  "H INNOV LLC — investor inquiry"
-)}`;
 
 export default function Home() {
+  const { t } = useI18n();
+  const investorMail = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
+    t.contact.mailSubject
+  )}`;
+
   return (
     <div className="min-h-screen bg-neutral-50 text-neutral-900 dark:bg-neutral-950 dark:text-neutral-100">
       <div className="glow">
@@ -20,37 +25,35 @@ export default function Home() {
             <div className="pointer-events-none absolute right-0 top-0 h-64 w-64 rounded-full bg-teal-500/10 blur-3xl dark:bg-teal-400/10" />
             <div className="flex flex-col gap-6 fade-in">
               <p className="text-xs uppercase tracking-[0.32em] text-neutral-500 dark:text-neutral-400">
-                H INNOV LLC · Deep tech · Delaware, USA
+                {t.hero.eyebrow}
               </p>
               <h1 className="text-balance text-4xl font-semibold leading-[1.08] text-neutral-900 dark:text-neutral-50 sm:text-5xl md:text-6xl">
-                Certification before autonomy.
+                {t.hero.title}
               </h1>
               <p className="max-w-2xl text-base text-neutral-700 dark:text-neutral-300 sm:text-lg">
-                We research Artificial General Intelligence (IAG) and industrialize a
-                deterministic certification engine: evidence in, reproducible verdicts out —
-                certify, refute, or abstain.
+                {t.hero.lead}
               </p>
               <div className="flex flex-wrap items-center gap-4">
                 <Link
-                  href={INVESTOR_MAIL}
+                  href={investorMail}
                   className="surface inline-flex items-center gap-2 rounded-full px-5 py-2 text-sm font-medium text-neutral-900 transition hover:border-neutral-300 dark:text-neutral-100 dark:hover:border-neutral-600"
                 >
-                  Investor inquiry
+                  {t.hero.ctaInvestor}
                 </Link>
                 <Link
                   href="https://www.florn.dev"
                   className="text-sm text-neutral-500 transition hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-neutral-200"
                 >
-                  Product: Florn →
+                  {t.hero.ctaProduct}
                 </Link>
               </div>
             </div>
 
             <div className="grid gap-3 border-t border-neutral-200/80 pt-8 dark:border-neutral-800 sm:grid-cols-3">
               {[
-                { k: "Focus", v: "IAG research + certification systems" },
-                { k: "Product", v: "Florn — live public interface" },
-                { k: "Stance", v: "Abstain over false certainty" }
+                { k: t.hero.focusK, v: t.hero.focusV },
+                { k: t.hero.productK, v: t.hero.productV },
+                { k: t.hero.stanceK, v: t.hero.stanceV }
               ].map((item) => (
                 <div key={item.k} className="fade-in-late">
                   <p className="text-[0.65rem] uppercase tracking-[0.28em] text-neutral-500 dark:text-neutral-400">
@@ -62,31 +65,14 @@ export default function Home() {
             </div>
           </section>
 
-          <Section
-            id="problem"
-            title="The problem"
-            subtitle="Autonomy is scaling faster than verifiable judgment."
-          >
+          <Section id="problem" title={t.problem.title} subtitle={t.problem.subtitle}>
             <div className="grid gap-6 lg:grid-cols-[1.2fr_1fr]">
               <div className="max-w-2xl space-y-4 text-sm text-neutral-700 dark:text-neutral-300 sm:text-base">
-                <p>
-                  Modern AI systems can generate fluent answers at scale. What they rarely
-                  provide is a decision that can be replayed, audited, and defended under fixed
-                  rules when the stakes are operational, legal, or safety-critical.
-                </p>
-                <p>
-                  Probabilistic confidence is not certification. A score that cannot be
-                  reconstructed is not an institutional fact. As autonomous systems move closer
-                  to real decisions, the missing layer is not more generation — it is
-                  evidence-gated judgment.
-                </p>
+                <p>{t.problem.p1}</p>
+                <p>{t.problem.p2}</p>
               </div>
               <ul className="surface space-y-4 rounded-2xl p-6 text-sm text-neutral-700 dark:text-neutral-300">
-                {[
-                  "Opaque model scores cannot be audited like a judgment.",
-                  "False certainty compounds faster than human review can catch it.",
-                  "Enterprises need outcomes they can replay under identical conditions."
-                ].map((line) => (
+                {[t.problem.b1, t.problem.b2, t.problem.b3].map((line) => (
                   <li key={line} className="flex gap-3">
                     <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-500/80" />
                     <span>{line}</span>
@@ -96,32 +82,16 @@ export default function Home() {
             </div>
           </Section>
 
-          <Section
-            id="thesis"
-            title="Thesis"
-            subtitle="Build the certification layer before autonomy becomes institutional."
-          >
+          <Section id="thesis" title={t.thesis.title} subtitle={t.thesis.subtitle}>
             <div className="surface rounded-2xl p-6 sm:p-8">
               <p className="max-w-3xl text-base text-neutral-800 dark:text-neutral-200 sm:text-lg">
-                The valuable unit is not a generated answer. It is a certified claim — rare,
-                warranted, and reproducible. Our work sits at the intersection of IAG research
-                and a production certification engine that treats abstention as a first-class
-                outcome.
+                {t.thesis.body}
               </p>
               <div className="mt-8 grid gap-4 sm:grid-cols-3">
                 {[
-                  {
-                    title: "Evidence-gated",
-                    body: "No certification without sufficient warrant."
-                  },
-                  {
-                    title: "Rule-bound",
-                    body: "Verdicts follow fixed criteria, not prompt mood."
-                  },
-                  {
-                    title: "Operator-grade",
-                    body: "Built for institutional use, not demo theatre."
-                  }
+                  { title: t.thesis.t1, body: t.thesis.d1 },
+                  { title: t.thesis.t2, body: t.thesis.d2 },
+                  { title: t.thesis.t3, body: t.thesis.d3 }
                 ].map((item) => (
                   <div key={item.title}>
                     <p className="text-sm font-semibold text-neutral-900 dark:text-neutral-100">
@@ -136,25 +106,12 @@ export default function Home() {
             </div>
           </Section>
 
-          <Section
-            id="research"
-            title="Research agenda"
-            subtitle="Public lines of inquiry. Methods and internals remain proprietary."
-          >
+          <Section id="research" title={t.research.title} subtitle={t.research.subtitle}>
             <div className="grid gap-4 md:grid-cols-3">
               {[
-                {
-                  title: "IAG foundations",
-                  body: "Long-horizon research on autonomous systems that reason from evidence rather than from probabilistic fluency alone."
-                },
-                {
-                  title: "Deterministic certification",
-                  body: "Engines that produce reproducible, auditable verdicts under fixed rules — not opaque model scores."
-                },
-                {
-                  title: "Epistemic discipline",
-                  body: "Certification is valuable only when rare and warranted. Abstention protects the meaning of a certified claim."
-                }
+                { title: t.research.t1, body: t.research.d1 },
+                { title: t.research.t2, body: t.research.d2 },
+                { title: t.research.t3, body: t.research.d3 }
               ].map((item) => (
                 <div key={item.title} className="surface rounded-2xl p-5">
                   <p className="text-sm font-semibold text-neutral-900 dark:text-neutral-100">
@@ -168,39 +125,18 @@ export default function Home() {
             </div>
           </Section>
 
-          <Section
-            id="engine"
-            title="The engine"
-            subtitle="What can be stated publicly about the system in production."
-          >
+          <Section id="engine" title={t.engine.title} subtitle={t.engine.subtitle}>
             <div className="grid gap-6 lg:grid-cols-[1.35fr_1fr]">
               <div className="surface flex flex-col gap-6 rounded-2xl p-6 sm:p-8">
                 <div className="space-y-4 text-sm text-neutral-700 dark:text-neutral-300 sm:text-base">
-                  <p>
-                    The engine examines structured data, identifies candidate relations, and
-                    returns decisions that can be replayed under the same inputs and the same
-                    rules.
-                  </p>
-                  <p>
-                    Public outcomes are limited to certified, refuted, or abstained judgments.
-                    We do not optimize for the volume of certifications. We optimize for the
-                    ontological value of a certified claim.
-                  </p>
+                  <p>{t.engine.p1}</p>
+                  <p>{t.engine.p2}</p>
                 </div>
                 <dl className="grid gap-4 sm:grid-cols-3">
                   {[
-                    {
-                      term: "Reproducible",
-                      def: "Same evidence, same rules, same verdict."
-                    },
-                    {
-                      term: "Auditable",
-                      def: "Decisions can be inspected against stated criteria."
-                    },
-                    {
-                      term: "Conservative",
-                      def: "When proof fails, the engine abstains."
-                    }
+                    { term: t.engine.k1, def: t.engine.v1 },
+                    { term: t.engine.k2, def: t.engine.v2 },
+                    { term: t.engine.k3, def: t.engine.v3 }
                   ].map((item) => (
                     <div key={item.term}>
                       <dt className="text-xs uppercase tracking-[0.28em] text-neutral-500 dark:text-neutral-400">
@@ -215,13 +151,13 @@ export default function Home() {
               </div>
               <div className="surface rounded-2xl p-6 sm:p-8">
                 <p className="text-xs uppercase tracking-[0.28em] text-neutral-500 dark:text-neutral-400">
-                  Public verdicts
+                  {t.engine.verdicts}
                 </p>
                 <ul className="mt-5 space-y-4 text-sm">
                   {[
-                    { label: "Certified", body: "Warranted under the applicable rules." },
-                    { label: "Refuted", body: "Contradicted by the available evidence." },
-                    { label: "Abstained", body: "Evidence insufficient for a claim." }
+                    { label: t.engine.cLabel, body: t.engine.cBody },
+                    { label: t.engine.rLabel, body: t.engine.rBody },
+                    { label: t.engine.aLabel, body: t.engine.aBody }
                   ].map((item) => (
                     <li key={item.label}>
                       <p className="font-semibold text-neutral-900 dark:text-neutral-100">
@@ -235,39 +171,29 @@ export default function Home() {
             </div>
           </Section>
 
-          <Section
-            id="product"
-            title="Product"
-            subtitle="Florn is the public interface of the certification engine."
-          >
+          <Section id="product" title={t.product.title} subtitle={t.product.subtitle}>
             <div className="surface flex flex-col gap-6 rounded-2xl p-6 sm:p-8">
               <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
                 <div className="max-w-2xl space-y-3">
                   <p className="text-[0.65rem] uppercase tracking-[0.28em] text-neutral-500 dark:text-neutral-400">
-                    Live
+                    {t.product.live}
                   </p>
                   <h3 className="text-xl font-semibold text-neutral-900 dark:text-neutral-100">
-                    Florn
+                    {t.product.name}
                   </h3>
                   <p className="text-sm text-neutral-700 dark:text-neutral-300 sm:text-base">
-                    Operators upload structured data and receive deterministic certification
-                    outcomes. Built for environments where a wrong certification is worse than
-                    silence.
+                    {t.product.body}
                   </p>
                 </div>
                 <Link
                   href="https://www.florn.dev"
                   className="inline-flex shrink-0 items-center gap-2 text-sm font-medium text-neutral-700 transition hover:text-neutral-900 dark:text-neutral-300 dark:hover:text-neutral-100"
                 >
-                  www.florn.dev →
+                  {t.product.link}
                 </Link>
               </div>
               <div className="grid gap-4 border-t border-neutral-200/80 pt-6 dark:border-neutral-800 sm:grid-cols-3">
-                {[
-                  "Deterministic decision path",
-                  "Evidence-bound outcomes",
-                  "No generative speculation as authority"
-                ].map((line) => (
+                {[t.product.f1, t.product.f2, t.product.f3].map((line) => (
                   <p key={line} className="text-sm text-neutral-600 dark:text-neutral-400">
                     {line}
                   </p>
@@ -276,29 +202,13 @@ export default function Home() {
             </div>
           </Section>
 
-          <Section
-            id="market"
-            title="Where it applies"
-            subtitle="B2B contexts where a certified claim must survive scrutiny."
-          >
+          <Section id="market" title={t.market.title} subtitle={t.market.subtitle}>
             <div className="grid gap-4 md:grid-cols-2">
               {[
-                {
-                  title: "Operational decision systems",
-                  body: "Environments where an automated relation or cause claim must be replayable before it enters a process."
-                },
-                {
-                  title: "Audit & compliance-adjacent workflows",
-                  body: "Teams that need judgment artifacts stronger than a model score and weaker than a human legal opinion."
-                },
-                {
-                  title: "Research & industrial data programs",
-                  body: "Organizations that already hold structured evidence and need certification discipline on top of it."
-                },
-                {
-                  title: "Autonomy under constraint",
-                  body: "Any path toward higher autonomy that cannot afford silent false positives."
-                }
+                { title: t.market.t1, body: t.market.d1 },
+                { title: t.market.t2, body: t.market.d2 },
+                { title: t.market.t3, body: t.market.d3 },
+                { title: t.market.t4, body: t.market.d4 }
               ].map((item) => (
                 <div key={item.title} className="surface rounded-2xl p-5">
                   <p className="text-sm font-semibold text-neutral-900 dark:text-neutral-100">
@@ -312,29 +222,13 @@ export default function Home() {
             </div>
           </Section>
 
-          <Section
-            id="signals"
-            title="Public signals"
-            subtitle="Only what can be stated without disclosing proprietary methods."
-          >
+          <Section id="signals" title={t.signals.title} subtitle={t.signals.subtitle}>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {[
-                {
-                  title: "Live product",
-                  body: "Florn is publicly accessible as the product surface of the engine."
-                },
-                {
-                  title: "Research program",
-                  body: "Active IAG and certification research under H INNOV LLC."
-                },
-                {
-                  title: "Production stance",
-                  body: "Engineered for conservative certification, not benchmark theatre."
-                },
-                {
-                  title: "Disclosure boundary",
-                  body: "Core methods remain closed. Serious diligence under NDA."
-                }
+                { title: t.signals.t1, body: t.signals.d1 },
+                { title: t.signals.t2, body: t.signals.d2 },
+                { title: t.signals.t3, body: t.signals.d3 },
+                { title: t.signals.t4, body: t.signals.d4 }
               ].map((item) => (
                 <div key={item.title} className="surface rounded-2xl p-5">
                   <p className="text-sm font-semibold text-neutral-900 dark:text-neutral-100">
@@ -348,59 +242,44 @@ export default function Home() {
             </div>
           </Section>
 
-          <Section
-            id="about"
-            title="Company"
-            subtitle="Founder-led deep-tech operator. Delaware, United States."
-          >
+          <Section id="about" title={t.about.title} subtitle={t.about.subtitle}>
             <div className="grid gap-6 lg:grid-cols-[1.3fr_1fr]">
               <div className="max-w-3xl space-y-4 text-sm text-neutral-700 dark:text-neutral-300 sm:text-base">
-                <p>
-                  H INNOV LLC builds and operates deterministic certification systems while
-                  advancing a proprietary IAG research program. The company is intentionally
-                  concentrated: research depth, product ownership, and long-term control of the
-                  certification stack.
-                </p>
-                <p>
-                  We do not publish core methods, certification law, or implementation detail.
-                  Public communication covers principles, product access, and direct contact.
-                  Deeper materials are shared selectively with qualified counterparties.
-                </p>
+                <p>{t.about.p1}</p>
+                <p>{t.about.p2}</p>
               </div>
               <div className="surface rounded-2xl p-6">
                 <p className="text-xs uppercase tracking-[0.28em] text-neutral-500 dark:text-neutral-400">
-                  Entity
+                  {t.about.entity}
                 </p>
                 <dl className="mt-4 space-y-3 text-sm text-neutral-700 dark:text-neutral-300">
                   <div>
-                    <dt className="text-neutral-500 dark:text-neutral-400">Legal name</dt>
+                    <dt className="text-neutral-500 dark:text-neutral-400">{t.about.legalName}</dt>
                     <dd className="mt-1 font-medium text-neutral-900 dark:text-neutral-100">
                       H INNOV LLC
                     </dd>
                   </div>
                   <div>
-                    <dt className="text-neutral-500 dark:text-neutral-400">Jurisdiction</dt>
-                    <dd className="mt-1">Delaware, United States</dd>
+                    <dt className="text-neutral-500 dark:text-neutral-400">
+                      {t.about.jurisdiction}
+                    </dt>
+                    <dd className="mt-1">{t.about.jurisdictionValue}</dd>
                   </div>
                   <div>
-                    <dt className="text-neutral-500 dark:text-neutral-400">Address</dt>
-                    <dd className="mt-1">8 The Green, Dover, DE 19901</dd>
+                    <dt className="text-neutral-500 dark:text-neutral-400">{t.about.address}</dt>
+                    <dd className="mt-1">{t.about.addressValue}</dd>
                   </div>
                 </dl>
               </div>
             </div>
           </Section>
 
-          <Section
-            id="contact"
-            title="Contact"
-            subtitle="Investors, enterprise, research, and press."
-          >
+          <Section id="contact" title={t.contact.title} subtitle={t.contact.subtitle}>
             <div className="surface flex flex-col gap-6 rounded-2xl p-6 sm:p-8">
               <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
                 <div>
                   <p className="text-xs uppercase tracking-[0.28em] text-neutral-500 dark:text-neutral-400">
-                    Direct
+                    {t.contact.direct}
                   </p>
                   <Link
                     href={`mailto:${CONTACT_EMAIL}`}
@@ -409,24 +288,23 @@ export default function Home() {
                     {CONTACT_EMAIL}
                   </Link>
                   <p className="mt-2 max-w-xl text-sm text-neutral-600 dark:text-neutral-400">
-                    For fundraising diligence: request an intro call. Technical internals are
-                    discussed only under appropriate confidentiality.
+                    {t.contact.note}
                   </p>
                 </div>
                 <div className="flex flex-wrap items-center gap-3">
                   <CopyButton value={CONTACT_EMAIL} />
                   <Link
-                    href={INVESTOR_MAIL}
+                    href={investorMail}
                     className="surface inline-flex items-center rounded-full px-4 py-2 text-xs font-semibold text-neutral-900 transition hover:border-neutral-300 dark:text-neutral-100 dark:hover:border-neutral-600"
                   >
-                    Email investors desk
+                    {t.contact.emailInvestors}
                   </Link>
                 </div>
               </div>
               <div className="grid gap-4 border-t border-neutral-200/80 pt-6 text-sm dark:border-neutral-800 sm:grid-cols-2">
                 <div>
                   <p className="text-xs uppercase tracking-[0.28em] text-neutral-500 dark:text-neutral-400">
-                    Phone
+                    {t.contact.phone}
                   </p>
                   <Link
                     href="tel:+13024120346"
@@ -437,10 +315,10 @@ export default function Home() {
                 </div>
                 <div>
                   <p className="text-xs uppercase tracking-[0.28em] text-neutral-500 dark:text-neutral-400">
-                    Address
+                    {t.contact.address}
                   </p>
                   <p className="mt-2 text-neutral-700 dark:text-neutral-300">
-                    8 The Green, Dover, DE 19901, USA
+                    {t.contact.addressValue}
                   </p>
                 </div>
               </div>

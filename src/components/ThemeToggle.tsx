@@ -1,8 +1,10 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { useI18n } from "./I18nProvider";
 
 export default function ThemeToggle() {
+  const { t } = useI18n();
   const [isDark, setIsDark] = useState(true);
 
   useEffect(() => {
@@ -24,9 +26,9 @@ export default function ThemeToggle() {
       type="button"
       onClick={toggleTheme}
       className="surface inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-xs font-medium text-neutral-700 transition hover:border-neutral-300 dark:text-neutral-200 dark:hover:border-neutral-600"
-      aria-label="Toggle color theme"
+      aria-label={t.theme.aria}
     >
-      {isDark ? "Light" : "Dark"}
+      {isDark ? t.theme.light : t.theme.dark}
     </button>
   );
 }
