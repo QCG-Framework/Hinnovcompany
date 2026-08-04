@@ -2,6 +2,14 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import I18nProvider from "@/components/I18nProvider";
 import CookieConsent from "@/components/CookieConsent";
+import JsonLd from "@/components/JsonLd";
+import {
+  SITE_DESCRIPTION,
+  SITE_KEYWORDS,
+  SITE_NAME,
+  SITE_TITLE,
+  SITE_URL
+} from "@/lib/site";
 import "./globals.css";
 
 const inter = Inter({
@@ -10,25 +18,62 @@ const inter = Inter({
   variable: "--font-inter"
 });
 
-const description =
-  "H INNOV LLC researches IAG and industrializes deterministic certification for evidence-gated, reproducible judgments. Operator of Florn. Delaware deep tech.";
-
 export const metadata: Metadata = {
-  title: "H INNOV LLC — Certification before autonomy",
-  description,
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: SITE_TITLE,
+    template: `%s · ${SITE_NAME}`
+  },
+  description: SITE_DESCRIPTION,
+  applicationName: SITE_NAME,
+  authors: [{ name: SITE_NAME, url: SITE_URL }],
+  creator: SITE_NAME,
+  publisher: SITE_NAME,
+  keywords: SITE_KEYWORDS,
+  category: "technology",
+  referrer: "origin-when-cross-origin",
+  formatDetection: {
+    email: false,
+    address: false,
+    telephone: false
+  },
+  alternates: {
+    canonical: "/",
+    languages: {
+      en: "/",
+      fr: "/",
+      "x-default": "/"
+    }
+  },
   icons: {
     icon: [{ url: "/favicon.svg", type: "image/svg+xml" }],
     shortcut: ["/favicon.svg"]
   },
-  openGraph: {
-    title: "H INNOV LLC",
-    description,
-    type: "website",
-    siteName: "H INNOV LLC"
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1
+    }
   },
-  metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL || "https://hinnovcompany.vercel.app"
-  )
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    alternateLocale: ["fr_FR"],
+    url: SITE_URL,
+    siteName: SITE_NAME,
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION
+  }
 };
 
 const langBootstrap = `
@@ -69,6 +114,7 @@ export default function RootLayout({
         <script dangerouslySetInnerHTML={{ __html: langBootstrap }} />
       </head>
       <body className={`${inter.variable} font-sans`}>
+        <JsonLd />
         <I18nProvider>
           {children}
           <CookieConsent />
