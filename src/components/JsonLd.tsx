@@ -48,7 +48,7 @@ export default function JsonLd() {
         availableLanguage: ["English", "French"]
       }
     ],
-    sameAs: ["https://www.florn.dev"]
+    sameAs: ["https://florn.dev"]
   };
 
   const website = {
@@ -71,7 +71,7 @@ export default function JsonLd() {
     name: "Florn",
     applicationCategory: "BusinessApplication",
     operatingSystem: "Web",
-    url: "https://www.florn.dev",
+    url: "https://florn.dev",
     description:
       "Public interface of H INNOV LLC’s deterministic certification engine for evidence-gated, reproducible judgments.",
     provider: {

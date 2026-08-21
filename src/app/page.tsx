@@ -41,7 +41,7 @@ export default function Home() {
                   {t.hero.ctaInvestor}
                 </Link>
                 <Link
-                  href="https://www.florn.dev"
+                  href="https://florn.dev"
                   className="text-sm text-neutral-500 transition hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-neutral-200"
                 >
                   {t.hero.ctaProduct}
@@ -186,7 +186,7 @@ export default function Home() {
                   </p>
                 </div>
                 <Link
-                  href="https://www.florn.dev"
+                  href="https://florn.dev"
                   className="inline-flex shrink-0 items-center gap-2 text-sm font-medium text-neutral-700 transition hover:text-neutral-900 dark:text-neutral-300 dark:hover:text-neutral-100"
                 >
                   {t.product.link}

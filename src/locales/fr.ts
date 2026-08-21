@@ -94,7 +94,7 @@ const fr: Dictionary = {
     live: "Live",
     name: "Florn",
     body: "Les opérateurs déposent des données structurées et reçoivent des résultats de certification déterministe. Conçu pour les environnements où une mauvaise certification est pire que le silence.",
-    link: "www.florn.dev →",
+    link: "florn.dev →",
     f1: "Chemin de décision déterministe",
     f2: "Résultats liés à la preuve",
     f3: "Aucune spéculation générative comme autorité"

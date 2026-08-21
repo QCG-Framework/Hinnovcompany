@@ -11,7 +11,7 @@ export const privacyFr: LegalDoc = {
       paragraphs: [
         "H INNOV LLC, 8 The Green, Dover, DE 19901, États-Unis.",
         "Contact pour les demandes relatives à la vie privée : hinnovllc@gmail.com.",
-        "H INNOV LLC exploite également Florn (www.florn.dev). Florn peut faire l’objet de conditions et mentions spécifiques. La présente Politique couvre le Site corporate, sauf mention contraire expresse."
+        "H INNOV LLC exploite également Florn (florn.dev). Florn peut faire l’objet de conditions et mentions spécifiques. La présente Politique couvre le Site corporate, sauf mention contraire expresse."
       ]
     },
     {
@@ -111,7 +111,7 @@ export const termsFr: LegalDoc = {
       heading: "1. Éditeur",
       paragraphs: [
         "Le Site est exploité par H INNOV LLC, 8 The Green, Dover, DE 19901, États-Unis. Contact : hinnovllc@gmail.com.",
-        "H INNOV LLC mène des recherches en Intelligence Artificielle Générale (IAG) et développe des systèmes de certification déterministe. Florn (www.florn.dev) est un produit exploité par H INNOV LLC et peut être soumis à des conditions produit distinctes."
+        "H INNOV LLC mène des recherches en Intelligence Artificielle Générale (IAG) et développe des systèmes de certification déterministe. Florn (florn.dev) est un produit exploité par H INNOV LLC et peut être soumis à des conditions produit distinctes."
       ]
     },
     {

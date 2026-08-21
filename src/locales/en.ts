@@ -92,7 +92,7 @@ const en = {
     live: "Live",
     name: "Florn",
     body: "Operators upload structured data and receive deterministic certification outcomes. Built for environments where a wrong certification is worse than silence.",
-    link: "www.florn.dev →",
+    link: "florn.dev →",
     f1: "Deterministic decision path",
     f2: "Evidence-bound outcomes",
     f3: "No generative speculation as authority"
