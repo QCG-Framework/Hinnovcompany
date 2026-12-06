@@ -2,7 +2,7 @@ const en = {
   meta: {
     title: "H INNOV LLC — Certification before autonomy",
     description:
-      "H INNOV LLC researches IAG and industrializes deterministic certification for evidence-gated, reproducible judgments. Operator of Florn. Delaware deep tech."
+      "H INNOV LLC researches IAG and industrializes deterministic certification for evidence-gated, reproducible judgments. Operator of FLORN. Delaware deep tech."
   },
   nav: {
     problem: "Problem",
@@ -29,11 +29,11 @@ const en = {
     lead:
       "We research Artificial General Intelligence (IAG) and industrialize a deterministic certification engine: evidence in, reproducible verdicts out — certify, refute, or abstain.",
     ctaInvestor: "Investor inquiry",
-    ctaProduct: "Product: Florn →",
+    ctaProduct: "Product: FLORN →",
     focusK: "Focus",
     focusV: "IAG research + certification systems",
     productK: "Product",
-    productV: "Florn — live public interface",
+    productV: "FLORN — live public interface",
     stanceK: "Stance",
     stanceV: "Abstain over false certainty"
   },
@@ -88,11 +88,11 @@ const en = {
   },
   product: {
     title: "Product",
-    subtitle: "Florn is the public interface of the certification engine.",
+    subtitle: "FLORN is the public interface of the certification engine.",
     live: "Live",
-    name: "Florn",
+    name: "FLORN",
     body: "Operators upload structured data and receive deterministic certification outcomes. Built for environments where a wrong certification is worse than silence.",
-    link: "florn.dev →",
+    link: "florn.ai →",
     f1: "Deterministic decision path",
     f2: "Evidence-bound outcomes",
     f3: "No generative speculation as authority"
@@ -113,7 +113,7 @@ const en = {
     title: "Public signals",
     subtitle: "Only what can be stated without disclosing proprietary methods.",
     t1: "Live product",
-    d1: "Florn is publicly accessible as the product surface of the engine.",
+    d1: "FLORN is publicly accessible as the product surface of the engine.",
     t2: "Research program",
     d2: "Active IAG and certification research under H INNOV LLC.",
     t3: "Production stance",

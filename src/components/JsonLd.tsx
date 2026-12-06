@@ -48,7 +48,12 @@ export default function JsonLd() {
         availableLanguage: ["English", "French"]
       }
     ],
-    sameAs: ["https://florn.dev"]
+    brand: {
+      "@type": "Brand",
+      name: "FLORN",
+      url: "https://florn.ai/"
+    },
+    sameAs: ["https://florn.ai/"]
   };
 
   const website = {
@@ -68,10 +73,18 @@ export default function JsonLd() {
   const software = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    name: "Florn",
-    applicationCategory: "BusinessApplication",
+    "@id": "https://florn.ai/#app",
+    name: "FLORN",
+    alternateName: "FLORN AI",
+    applicationCategory: "ScienceApplication",
     operatingSystem: "Web",
-    url: "https://florn.dev",
+    url: "https://florn.ai/",
+    sameAs: [
+      "https://www.linkedin.com/company/florn/",
+      "https://github.com/FLORN-AI",
+      "https://www.youtube.com/@FLORN-AI",
+      "https://www.wikidata.org/wiki/Q142397705"
+    ],
     description:
       "Public interface of H INNOV LLC’s deterministic certification engine for evidence-gated, reproducible judgments.",
     provider: {
