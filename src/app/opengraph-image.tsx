@@ -87,7 +87,7 @@ export default function OpenGraphImage() {
           }}
         >
           <span style={{ color: "#2dd4bf" }}>Deep tech · Delaware, USA</span>
-          <span>florn.dev</span>
+          <span>florn.ai</span>
         </div>
       </div>
     ),

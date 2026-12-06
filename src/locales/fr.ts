@@ -4,7 +4,7 @@ const fr: Dictionary = {
   meta: {
     title: "H INNOV LLC — La certification avant l'autonomie",
     description:
-      "H INNOV LLC mène des recherches en IAG et industrialise une certification déterministe pour des jugements reproductibles, fondés sur la preuve. Opérateur de Florn. Deep tech Delaware."
+      "H INNOV LLC mène des recherches en IAG et industrialise une certification déterministe pour des jugements reproductibles, fondés sur la preuve. Opérateur de FLORN. Deep tech Delaware."
   },
   nav: {
     problem: "Problème",
@@ -31,11 +31,11 @@ const fr: Dictionary = {
     lead:
       "Nous menons des recherches en Intelligence Artificielle Générale (IAG) et industrialisons un moteur de certification déterministe : la preuve entre, des verdicts reproductibles sortent — certifier, réfuter ou s'abstenir.",
     ctaInvestor: "Contact investisseurs",
-    ctaProduct: "Produit : Florn →",
+    ctaProduct: "Produit : FLORN →",
     focusK: "Focus",
     focusV: "Recherche IAG + systèmes de certification",
     productK: "Produit",
-    productV: "Florn — interface publique live",
+    productV: "FLORN — interface publique live",
     stanceK: "Posture",
     stanceV: "S'abstenir plutôt que fausse certitude"
   },
@@ -90,11 +90,11 @@ const fr: Dictionary = {
   },
   product: {
     title: "Produit",
-    subtitle: "Florn est l'interface publique du moteur de certification.",
+    subtitle: "FLORN est l'interface publique du moteur de certification.",
     live: "Live",
-    name: "Florn",
+    name: "FLORN",
     body: "Les opérateurs déposent des données structurées et reçoivent des résultats de certification déterministe. Conçu pour les environnements où une mauvaise certification est pire que le silence.",
-    link: "florn.dev →",
+    link: "florn.ai →",
     f1: "Chemin de décision déterministe",
     f2: "Résultats liés à la preuve",
     f3: "Aucune spéculation générative comme autorité"
@@ -115,7 +115,7 @@ const fr: Dictionary = {
     title: "Signaux publics",
     subtitle: "Uniquement ce qui peut être dit sans divulguer les méthodes propriétaires.",
     t1: "Produit live",
-    d1: "Florn est accessible publiquement comme surface produit du moteur.",
+    d1: "FLORN est accessible publiquement comme surface produit du moteur.",
     t2: "Programme de recherche",
     d2: "Recherche active en IAG et certification sous H INNOV LLC.",
     t3: "Posture de production",

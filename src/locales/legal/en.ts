@@ -7,16 +7,16 @@ export type LegalDoc = {
 
 export const privacyEn: LegalDoc = {
   title: "Privacy Policy",
-  updated: "Last updated: August 4, 2026",
+  updated: "Last updated: December 6, 2026",
   intro:
-    "This Privacy Policy explains how H INNOV LLC (“H INNOV”, “we”, “us”) collects, uses, and shares information when you visit the corporate website available at hinnovcompany.vercel.app and related pages operated by H INNOV LLC (the “Site”). It is intended to address requirements relevant to visitors in the European Economic Area, the United Kingdom, Switzerland, and California.",
+    "This Privacy Policy explains how H INNOV LLC (“H INNOV”, “we”, “us”) collects, uses, and shares information when you visit the corporate website available at www.hinnovcompany.com and related pages operated by H INNOV LLC (the “Site”). It is intended to address requirements relevant to visitors in the European Economic Area, the United Kingdom, Switzerland, and California.",
   sections: [
     {
       heading: "1. Controller / Business",
       paragraphs: [
         "H INNOV LLC, 8 The Green, Dover, DE 19901, United States.",
         "Contact for privacy requests: hinnovllc@gmail.com.",
-        "H INNOV LLC also operates Florn (florn.dev). Florn may have additional product-specific terms and notices. This Policy covers the corporate Site unless another notice expressly applies."
+        "H INNOV LLC also operates FLORN (florn.ai). FLORN may have additional product-specific terms and notices. This Policy covers the corporate Site unless another notice expressly applies."
       ]
     },
     {
@@ -108,15 +108,15 @@ export const privacyEn: LegalDoc = {
 
 export const termsEn: LegalDoc = {
   title: "Terms of Use",
-  updated: "Last updated: August 4, 2026",
+  updated: "Last updated: December 6, 2026",
   intro:
-    "These Terms of Use (“Terms”) govern access to and use of the corporate website of H INNOV LLC available at hinnovcompany.vercel.app and related corporate pages (the “Site”). By using the Site, you agree to these Terms.",
+    "These Terms of Use (“Terms”) govern access to and use of the corporate website of H INNOV LLC available at www.hinnovcompany.com and related corporate pages (the “Site”). By using the Site, you agree to these Terms.",
   sections: [
     {
       heading: "1. Operator",
       paragraphs: [
         "The Site is operated by H INNOV LLC, 8 The Green, Dover, DE 19901, United States. Contact: hinnovllc@gmail.com.",
-        "H INNOV LLC researches Artificial General Intelligence (IAG) and develops deterministic certification systems. Florn (florn.dev) is a product operated by H INNOV LLC and may be subject to separate product terms."
+        "H INNOV LLC researches Artificial General Intelligence (IAG) and develops deterministic certification systems. FLORN (florn.ai) is a product operated by H INNOV LLC and may be subject to separate product terms."
       ]
     },
     {
@@ -143,14 +143,14 @@ export const termsEn: LegalDoc = {
     {
       heading: "5. Third-party links and products",
       paragraphs: [
-        "The Site may link to Florn or other third-party sites. Those sites are governed by their own terms and privacy notices. H INNOV LLC is not responsible for third-party content outside its control."
+        "The Site may link to FLORN or other third-party sites. Those sites are governed by their own terms and privacy notices. H INNOV LLC is not responsible for third-party content outside its control."
       ]
     },
     {
       heading: "6. No warranty",
       paragraphs: [
         "The Site is provided “as is” and “as available”. To the fullest extent permitted by law, H INNOV LLC disclaims warranties of accuracy, completeness, merchantability, fitness for a particular purpose, and non-infringement.",
-        "Research descriptions are high-level and may evolve. Public statements do not expand any product warranty under separate Florn terms."
+        "Research descriptions are high-level and may evolve. Public statements do not expand any product warranty under separate FLORN terms."
       ]
     },
     {

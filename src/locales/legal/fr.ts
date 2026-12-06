@@ -2,16 +2,16 @@ import type { LegalDoc } from "./en";
 
 export const privacyFr: LegalDoc = {
   title: "Politique de confidentialité",
-  updated: "Dernière mise à jour : 4 août 2026",
+  updated: "Dernière mise à jour : 6 décembre 2026",
   intro:
-    "La présente Politique de confidentialité explique comment H INNOV LLC (« H INNOV », « nous ») collecte, utilise et partage des informations lorsque vous visitez le site corporate disponible sur hinnovcompany.vercel.app et les pages associées exploitées par H INNOV LLC (le « Site »). Elle vise notamment les visiteurs situés dans l’Espace économique européen, au Royaume-Uni, en Suisse et en Californie.",
+    "La présente Politique de confidentialité explique comment H INNOV LLC (« H INNOV », « nous ») collecte, utilise et partage des informations lorsque vous visitez le site corporate disponible sur www.hinnovcompany.com et les pages associées exploitées par H INNOV LLC (le « Site »). Elle vise notamment les visiteurs situés dans l’Espace économique européen, au Royaume-Uni, en Suisse et en Californie.",
   sections: [
     {
       heading: "1. Responsable de traitement / entreprise",
       paragraphs: [
         "H INNOV LLC, 8 The Green, Dover, DE 19901, États-Unis.",
         "Contact pour les demandes relatives à la vie privée : hinnovllc@gmail.com.",
-        "H INNOV LLC exploite également Florn (florn.dev). Florn peut faire l’objet de conditions et mentions spécifiques. La présente Politique couvre le Site corporate, sauf mention contraire expresse."
+        "H INNOV LLC exploite également FLORN (florn.ai). FLORN peut faire l’objet de conditions et mentions spécifiques. La présente Politique couvre le Site corporate, sauf mention contraire expresse."
       ]
     },
     {
@@ -103,15 +103,15 @@ export const privacyFr: LegalDoc = {
 
 export const termsFr: LegalDoc = {
   title: "Conditions d’utilisation",
-  updated: "Dernière mise à jour : 4 août 2026",
+  updated: "Dernière mise à jour : 6 décembre 2026",
   intro:
-    "Les présentes Conditions d’utilisation (« Conditions ») régissent l’accès et l’utilisation du site corporate de H INNOV LLC disponible sur hinnovcompany.vercel.app et des pages corporate associées (le « Site »). En utilisant le Site, vous acceptez ces Conditions.",
+    "Les présentes Conditions d’utilisation (« Conditions ») régissent l’accès et l’utilisation du site corporate de H INNOV LLC disponible sur www.hinnovcompany.com et des pages corporate associées (le « Site »). En utilisant le Site, vous acceptez ces Conditions.",
   sections: [
     {
       heading: "1. Éditeur",
       paragraphs: [
         "Le Site est exploité par H INNOV LLC, 8 The Green, Dover, DE 19901, États-Unis. Contact : hinnovllc@gmail.com.",
-        "H INNOV LLC mène des recherches en Intelligence Artificielle Générale (IAG) et développe des systèmes de certification déterministe. Florn (florn.dev) est un produit exploité par H INNOV LLC et peut être soumis à des conditions produit distinctes."
+        "H INNOV LLC mène des recherches en Intelligence Artificielle Générale (IAG) et développe des systèmes de certification déterministe. FLORN (florn.ai) est un produit exploité par H INNOV LLC et peut être soumis à des conditions produit distinctes."
       ]
     },
     {
@@ -138,14 +138,14 @@ export const termsFr: LegalDoc = {
     {
       heading: "5. Liens et produits tiers",
       paragraphs: [
-        "Le Site peut renvoyer vers Florn ou d’autres sites tiers. Ces sites sont régis par leurs propres conditions et politiques de confidentialité. H INNOV LLC n’est pas responsable des contenus tiers hors de son contrôle."
+        "Le Site peut renvoyer vers FLORN ou d’autres sites tiers. Ces sites sont régis par leurs propres conditions et politiques de confidentialité. H INNOV LLC n’est pas responsable des contenus tiers hors de son contrôle."
       ]
     },
     {
       heading: "6. Absence de garantie",
       paragraphs: [
         "Le Site est fourni « en l’état » et « selon disponibilité ». Dans toute la mesure permise par la loi, H INNOV LLC exclut les garanties d’exactitude, d’exhaustivité, de qualité marchande, d’adéquation à un usage particulier et d’absence de contrefaçon.",
-        "Les descriptions de recherche sont de haut niveau et peuvent évoluer. Les déclarations publiques n’étendent aucune garantie produit prévue par des conditions Florn distinctes."
+        "Les descriptions de recherche sont de haut niveau et peuvent évoluer. Les déclarations publiques n’étendent aucune garantie produit prévue par des conditions FLORN distinctes."
       ]
     },
     {
