@@ -88,7 +88,7 @@ const en = {
   },
   product: {
     title: "Product",
-    subtitle: "FLORN is the public interface of the certification engine.",
+    subtitle: "FLORN checks whether data support a hypothesis. It is the public interface of the certification engine.",
     live: "Live",
     name: "FLORN",
     body: "Operators upload structured data and receive deterministic certification outcomes. Built for environments where a wrong certification is worse than silence.",

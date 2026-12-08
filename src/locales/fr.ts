@@ -90,7 +90,7 @@ const fr: Dictionary = {
   },
   product: {
     title: "Produit",
-    subtitle: "FLORN est l'interface publique du moteur de certification.",
+    subtitle: "FLORN vérifie si les données confirment une hypothèse. C'est l'interface publique du moteur de certification.",
     live: "Live",
     name: "FLORN",
     body: "Les opérateurs déposent des données structurées et reçoivent des résultats de certification déterministe. Conçu pour les environnements où une mauvaise certification est pire que le silence.",

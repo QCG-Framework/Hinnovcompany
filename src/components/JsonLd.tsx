@@ -86,7 +86,7 @@ export default function JsonLd() {
       "https://www.wikidata.org/wiki/Q142397705"
     ],
     description:
-      "Public interface of H INNOV LLC’s deterministic certification engine for evidence-gated, reproducible judgments.",
+      "FLORN checks whether your data support a hypothesis. An independent judge answers CERTIFIED, REJECTED or ABSTAIN, and FLORN can check a PDF report’s figures against its source data.",
     provider: {
       "@type": "Organization",
       name: SITE_NAME,
